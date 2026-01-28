@@ -1,0 +1,113 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 100px;
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    /* height: 100vh; */
+
+}
+
+
+.calculator {
+
+    width: 400px;
+    height: 450px;
+    border-style: 1px, solid;
+    background: rgb(245, 243, 243);
+    border-radius: 20px;
+    padding: 20px;
+   
+    backdrop-filter: blur(5px);
+
+    background-color: rgba(129, 116, 116, 0.3);
+    background-image: url(./image/codioful-formerly-gradienta-9X6tbXe_bw4-unsplash.jpg);
+
+
+}
+
+.calculator>h2 {
+    text-align: center;
+    font-size: xx-large;
+}
+
+.form {
+    margin-top: 30px;
+
+}
+
+
+
+.yourAge,
+.yourHeight,
+.yourWeight {
+    color: rgb(216, 57, 57);
+    visibility: hidden;
+}
+
+.age,
+.height,
+.weight {
+    margin-top: 10px;
+    border-radius: 20px;
+    height: 30px;
+    width: 100%;
+    padding: 10px;
+    border: none;
+   
+
+}
+
+
+button {
+    margin-top: 40px;
+    height: 30px;
+    width: 100%;
+    border-radius: 20px;
+    background-color: rgb(233, 135, 168);
+    color: white;
+    border: none;
+
+}
+
+button:hover {
+    cursor: pointer;
+    color: red;
+    background-color: white;
+}
+
+#result {
+    margin-top: 20px;
+    color: red;
+}
+
+#bmi-result {
+    margin-top: 20px;
+    /* color: red; */
+
+}
+
+.condition {
+    margin-top: 20px;
+}
+
+.output {
+    border-radius: 20px;
+    height: 30px;
+    /* width: 100%; */
+    color: rgb(114, 45, 45);
+    border: none;
+}
+
+#weight-condition {
+    color: rgb(114, 45, 45);
+}
